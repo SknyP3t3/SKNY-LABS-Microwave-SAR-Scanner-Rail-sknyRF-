@@ -105,7 +105,7 @@ Filament (sliced, 20% infill): left rail ~56 cm³, right rail ~55 cm³, each sta
 ## Quick start — Python SAR simulator
 
 ```bash
-git clone https://github.com/<your-username>/skny-sar-rail.git
+git clone https://github.com/<sknyp3t3>/skny-sar-rail.git
 cd skny-sar-rail/software
 pip install -r requirements.txt
 
