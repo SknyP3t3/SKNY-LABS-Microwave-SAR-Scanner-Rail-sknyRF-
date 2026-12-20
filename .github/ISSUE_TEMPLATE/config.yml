@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Report a security concern
+    url: https://github.com/SknyP3t3/SKNY-LABS-Microwave-SAR-Scanner-Rail-sknyRF-/security/policy
+    about: Read the private reporting instructions before posting any details.
+  - name: Ask a build or setup question
+    url: https://github.com/SknyP3t3/SKNY-LABS-Microwave-SAR-Scanner-Rail-sknyRF-/discussions
+    about: Get help with setup, printing or the simulator.
