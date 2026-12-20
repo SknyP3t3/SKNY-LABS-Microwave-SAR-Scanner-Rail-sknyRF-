@@ -30,6 +30,8 @@ Every STL was reloaded and checked: watertight, single body, flat at Z = 0, fits
 
 ---
 
+[Accessibility and reporting barriers](ACCESSIBILITY.md)
+
 ## Repository layout
 
 All files are in the repository root.
