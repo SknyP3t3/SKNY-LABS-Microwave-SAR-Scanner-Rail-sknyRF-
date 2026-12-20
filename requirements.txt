@@ -1,0 +1,5 @@
+numpy
+scipy
+matplotlib
+# Optional, only for live sknyRF (AD9363) capture in v2:
+# pylibiio
