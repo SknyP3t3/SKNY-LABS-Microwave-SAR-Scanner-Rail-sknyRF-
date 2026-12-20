@@ -1,7 +1,7 @@
 # SKNY LABS — Microwave SAR Scanner Rail (`sknyRF`)
 
 <p align="center">
-  <img src="docs/images/sar_rail_hero.png" alt="SKNY LABS Microwave SAR Scanner Rail studio render" width="900">
+  <img src="sar_rail_hero.png" alt="SKNY LABS Microwave SAR Scanner Rail studio render" width="900">
 </p>
 
 **SAR = Synthetic Aperture Radar.** Slide one pair of antennas along a 3D-printed rail in 10 mm clicks, record the microwave echo at every click, and reconstruct a 2D image of objects hidden inside a cardboard box.
@@ -15,7 +15,7 @@ Built by **SKNY LABS** for the **`sknyRF` platform** — an AD9363 / Zynq-7010 s
 ## Simulated 5.80 GHz SAR image
 
 <p align="center">
-  <img src="docs/images/sar_sim_5800mhz.png" alt="Simulated 5.80 GHz SAR reconstruction" width="760">
+  <img src="sar_sim_5800mhz.png" alt="Simulated 5.80 GHz SAR reconstruction" width="760">
 </p>
 
 Two simulated hidden metal objects at (90, 250) mm and (215, 290) mm (green circles = true positions). The back-projection reconstruction places the peaks within about 5–8 mm of the true positions.
@@ -23,7 +23,7 @@ Two simulated hidden metal objects at (90, 250) mm and (215, 290) mm (green circ
 ## Gate-5 QA sheet
 
 <p align="center">
-  <img src="docs/images/sar_gate5_qa.png" alt="SKNY LABS Gate-5 QA sheet" width="900">
+  <img src="sar_gate5_qa.png" alt="SKNY LABS Gate-5 QA sheet" width="900">
 </p>
 
 Every STL was reloaded and checked: watertight, single body, flat at Z = 0, fits the A1 Mini bed, and the digital assembly has zero overlaps (dovetail 0.25 mm/side clearance, stand tenons 0.25 mm, sled clear at all 30 notch positions, both SMA holes 6.6 mm and cut all the way through).
@@ -32,39 +32,23 @@ Every STL was reloaded and checked: watertight, single body, flat at Z = 0, fits
 
 ## Repository layout
 
-```
-skny-sar-rail-github/
-├── README.md
-├── LICENSE
-├── .gitignore
-├── stl/                     3D-printable parts (print orientation baked in, flat on Z = 0)
-│   ├── sar_rail_left.stl
-│   ├── sar_rail_right.stl
-│   ├── sar_end_stand.stl
-│   ├── sar_antenna_sled.stl
-│   ├── sar_skny_labs_badge.stl
-│   ├── sar_badge_snap_pin.stl
-│   └── sar_badge_fit_coupon.stl
-├── software/
-│   ├── skny_sar_scanner.py  simulator + back-projection reconstruction (+ v2 live capture)
-│   └── requirements.txt
-└── docs/images/
-    ├── sar_rail_hero.png
-    ├── sar_sim_5800mhz.png
-    └── sar_gate5_qa.png
-```
+All files are in the repository root.
+
+- **Print the rail** — Use the seven STL links in the parts table below. Each part is oriented for printing with its base at Z = 0.
+- **Run the simulation** — [Python scanner](skny_sar_scanner.py) and [dependencies](requirements.txt).
+- **View the images** — [Rail render](sar_rail_hero.png), [simulated reconstruction](sar_sim_5800mhz.png), and [QA sheet](sar_gate5_qa.png).
 
 ## Bill of materials
 
 | Part | Qty | Print size (mm) | Notes |
 |---|---|---|---|
-| `stl/sar_rail_left.stl` | 1 | 165.0 × 30.0 × 36.0 | dovetail socket, badge pocket + 2 snap-pin holes (3.6 mm), end tenon |
-| `stl/sar_rail_right.stl` | 1 | 165.0 × 30.0 × 36.0 | dovetail tail, end tenon |
-| `stl/sar_end_stand.stl` | 2 | 90.0 × 14.0 × 58.7 | A-frame leg, prints upright as modelled, tenon socket |
-| `stl/sar_antenna_sled.stl` | 1 | 50.0 × 39.7 × 68.8 | sliding carriage, loop handle, detent spring tongue, 2 × 6.6 mm SMA holes 32 mm apart |
-| `stl/sar_skny_labs_badge.stl` | 1 | 62.0 × 17.0 × 2.4 | separate snap-in badge: flat 1.6 mm plate + 0.8 mm raised SKNY LABS lettering, 2 press-fit sockets on the back |
-| `stl/sar_badge_snap_pin.stl` | 4 (need 2) | 3.2 × 3.2 × 5.4 | separate snap pins (spares included) |
-| `stl/sar_badge_fit_coupon.stl` | optional | 80.0 × 30.0 × 36.0 | short rail slice with the badge pocket to test the badge fit first |
+| [`sar_rail_left.stl`](sar_rail_left.stl) | 1 | 165.0 × 30.0 × 36.0 | dovetail socket, badge pocket + 2 snap-pin holes (3.6 mm), end tenon |
+| [`sar_rail_right.stl`](sar_rail_right.stl) | 1 | 165.0 × 30.0 × 36.0 | dovetail tail, end tenon |
+| [`sar_end_stand.stl`](sar_end_stand.stl) | 2 | 90.0 × 14.0 × 58.7 | A-frame leg, prints upright as modelled, tenon socket |
+| [`sar_antenna_sled.stl`](sar_antenna_sled.stl) | 1 | 50.0 × 39.7 × 68.8 | sliding carriage, loop handle, detent spring tongue, 2 × 6.6 mm SMA holes 32 mm apart |
+| [`sar_skny_labs_badge.stl`](sar_skny_labs_badge.stl) | 1 | 62.0 × 17.0 × 2.4 | separate snap-in badge: flat 1.6 mm plate + 0.8 mm raised SKNY LABS lettering, 2 press-fit sockets on the back |
+| [`sar_badge_snap_pin.stl`](sar_badge_snap_pin.stl) | 4 (need 2) | 3.2 × 3.2 × 5.4 | separate snap pins (spares included) |
+| [`sar_badge_fit_coupon.stl`](sar_badge_fit_coupon.stl) | optional | 80.0 × 30.0 × 36.0 | short rail slice with the badge pocket to test the badge fit first |
 
 **Hardware (not printed):**
 
@@ -105,9 +89,9 @@ Filament (sliced, 20% infill): left rail ~56 cm³, right rail ~55 cm³, each sta
 ## Quick start — Python SAR simulator
 
 ```bash
-git clone https://github.com/<sknyp3t3>/skny-sar-rail.git
-cd skny-sar-rail/software
-pip install -r requirements.txt
+git clone https://github.com/SknyP3t3/SKNY-LABS-Microwave-SAR-Scanner-Rail-sknyRF-.git skny-sar-rail
+cd skny-sar-rail
+python3 -m pip install -r requirements.txt
 
 # 5.80 GHz simulation, no hardware needed -> sar_sim_demo_output.png
 python3 skny_sar_scanner.py --sim
